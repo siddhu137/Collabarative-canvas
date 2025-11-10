@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  height: 100vh;
+}
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 200px;
+  height: 50px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 10px;
+  border-bottom: 1px solid #eaeaea;
+  z-index: 10;
+}
+
+.topbar .right {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.sidebar {
+  width: 200px;
+  border-left: 1px solid #eee;
+  padding: 12px;
+  background: #fafafa;
+  overflow-y: auto;
+}
+
+.main {
+  flex: 1;
+  margin-top: 50px;
+  position: relative;
+}
+
+#drawingCanvas {
+  display: block;
+  width: 100%;
+  height: calc(100vh - 50px);
+  cursor: crosshair;
+}
+
+#cursors {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  width: 100%;
+  height: calc(100vh - 50px);
+}
+.cursor-dot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 4px 6px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+}
